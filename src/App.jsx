@@ -1,4 +1,4 @@
-import MusicPlayer from "./components/MusicPlayer"
+import AppleMusic from "./components/AppleMusic"
 import StreakTracker from "./components/StreakTracker"
 import Diagnosis from "./components/Diagnosis"
 import WaterReminder from "./components/WaterReminder"
@@ -48,7 +48,7 @@ function App() {
 <WaterReminder />
 <Diagnosis />
 <StreakTracker />
-<MusicPlayer />
+<AppleMusic />
       </div>
     </div>
   )
