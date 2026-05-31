@@ -41,7 +41,7 @@ function IntroAnimation() {
         transition={{ delay: 3 }}
         className="mt-6 text-3xl font-bold text-pink-600"
       >
-        Welcome Bubloooo 🌸
+        Welcome sweenyyyyyyy 🌸
       </motion.h1>
 
     </div>
