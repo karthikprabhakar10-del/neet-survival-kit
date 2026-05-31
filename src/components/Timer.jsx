@@ -4,9 +4,9 @@ function Timer() {
   const [seconds, setSeconds] = useState(1500)
   const [isActive, setIsActive] = useState(false)
   const timerMessages = [
-  "Sweeney 😭 go drink water immediately 💧",
+  "Sweeny 😭 go drink water immediately 💧",
   "Break time future doctor 🌸",
-  "Okay Sweeney, enough studying. Touch grass 🌱",
+  "Okay Sweeny, enough studying. Touch grass 🌱",
   "Your brain deserves 5 mins recovery ☕",
   "NEET can wait 5 mins 😭",
   "Proud of you Sweeney 🩺",
