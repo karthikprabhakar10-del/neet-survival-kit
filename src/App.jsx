@@ -1,3 +1,5 @@
+import { useEffect, useState } from "react"
+import IntroAnimation from "./components/IntroAnimation"
 import AppleMusic from "./components/AppleMusic"
 import StreakTracker from "./components/StreakTracker"
 import Diagnosis from "./components/Diagnosis"
@@ -5,6 +7,17 @@ import WaterReminder from "./components/WaterReminder"
 import FloatingEmojis from "./components/FloatingEmojis"
 import Timer from "./components/Timer"
 function App() {
+  const [showIntro, setShowIntro] = useState(true)
+  useEffect(() => {
+  const timer = setTimeout(() => {
+    setShowIntro(false)
+  }, 5000)
+
+  return () => clearTimeout(timer)
+}, [])
+if (showIntro) {
+  return <IntroAnimation />
+}
   const quotes = [
     "AIR 1 won’t come from Instagram reels 😭",
     "Future doctor loading... 🩺",
